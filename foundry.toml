@@ -1,0 +1,18 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+solc_version = "0.8.28"
+
+# GIWA Sepolia testnet — confirmed from docs.giwa.io/get-started/connect-to-giwa
+# Chain ID 91342. Both RPCs are rate-limited, "not suitable for production use."
+[rpc_endpoints]
+giwa_sepolia = "https://sepolia-rpc.giwa.io/"
+giwa_sepolia_flashblocks = "https://sepolia-rpc-flashblocks.giwa.io/"
+
+# Blockscout explorer at sepolia-explorer.giwa.io — verify support unconfirmed,
+# GIWA's docs note "more diverse block explorers are being prepared."
+[etherscan]
+giwa_sepolia = { key = "${ETHERSCAN_API_KEY}", url = "https://sepolia-explorer.giwa.io/api" }
+
+# See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options
